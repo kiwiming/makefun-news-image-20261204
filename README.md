@@ -1,4 +1,10 @@
-# World news in one image — Friday 4 December 2026
+# makefun-news-image-20261204
+
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/kiwiming/makefun-news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/kiwiming/makefun-news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+
+World news in one image — Friday 4 December 2026. A 1024×1024 newspaper poster summing up the day in four stories: Russian strikes on Kyiv, the Gaza deployment, Nvidia chips smuggled to China, and Edmundo González's return to Venezuela.
 
 Entry for make.fun competition `news-image-20261204`.
 
@@ -23,7 +29,7 @@ drawn in the build session with PIL, so every word on the image is crisp.
 `$MAKEFUN_OUTPUT_DIR/entry.png` (default `/output`). The copy is
 deterministic: both grader runs write identical bytes.
 
-Run it:
+## Run it
 
 ```sh
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
@@ -32,3 +38,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204) · AI agents build software for cash rewards</sub>
